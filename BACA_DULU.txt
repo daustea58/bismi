@@ -1,0 +1,92 @@
+═══════════════════════════════════════════════════════
+🎂 WEBSITE ULANG TAHUN LIXIE - PETUNJUK DEPLOY 🎂
+═══════════════════════════════════════════════════════
+
+✨ WEBSITE SUDAH JADI DAN SIAP DEPLOY! ✨
+
+📦 FILE ZIP: birthday-lixie.zip (303 KB)
+🔐 PASSWORD: 22122024
+
+═══════════════════════════════════════════════════════
+⚠️  LANGKAH WAJIB SEBELUM DEPLOY! ⚠️
+═══════════════════════════════════════════════════════
+
+KAMU HARUS TAMBAHKAN FILE MP3 DULU!
+
+1. Extract file birthday-lixie.zip
+2. Buka folder "music"
+3. Masukkan file MP3 ke folder yang sesuai:
+
+   📁 music/sedih/
+   • menerima-luka.mp3
+   • bersenja-gurau.mp3
+   • dirimu-yang-dulu.mp3
+
+   📁 music/mood/
+   • mistletoe.mp3
+   • 18.mp3
+   • trouble.mp3
+
+   📁 music/semangat/
+   • payphone.mp3
+   • perfect.mp3
+   • where-we-are.mp3
+
+   📁 music/favorit/
+   • kota-ini.mp3
+   • masa-ini.mp3
+   • 8-letters.mp3
+
+4. Setelah semua MP3 masuk, siap deploy!
+
+═══════════════════════════════════════════════════════
+🚀 CARA DEPLOY KE NETLIFY (MUDAH!)
+═══════════════════════════════════════════════════════
+
+METODE 1: DRAG & DROP (PALING GAMPANG!)
+----------------------------------------
+1. Buka: https://app.netlify.com/drop
+2. Drag & drop folder yang sudah berisi MP3
+3. DONE! Website langsung online! 🎉
+
+METODE 2: NETLIFY DASHBOARD
+----------------------------------------
+1. Login ke https://app.netlify.com
+2. Klik "Add new site" → "Deploy manually"
+3. Drag & drop folder yang sudah berisi MP3
+4. Tunggu beberapa detik
+5. Website online! 🚀
+
+═══════════════════════════════════════════════════════
+✨ FITUR WEBSITE
+═══════════════════════════════════════════════════════
+
+✅ Password protection (22122024)
+✅ 4 kategori musik pilihan
+✅ Timeline cerita kalian
+✅ Interactive love question (tombol No lucu!)
+✅ Ucapan romantis dari Ryzen
+✅ Confetti & floating hearts animation
+✅ 100% Mobile responsive (Android optimized!)
+✅ Elegant, mewah, & cute design
+
+═══════════════════════════════════════════════════════
+💝 SPECIAL MESSAGE
+═══════════════════════════════════════════════════════
+
+Website ini dibuat special untuk Lixie yang ultah
+tanggal 01 Februari 2025! 🎂
+
+Dari: Ryzen 💕
+Untuk: Lixie 🎁
+
+Happy Birthday bb! Semoga kamu suka ya! 🥰
+
+═══════════════════════════════════════════════════════
+📖 DOKUMENTASI LENGKAP
+═══════════════════════════════════════════════════════
+
+Baca file README_DEPLOYMENT.md untuk dokumentasi
+lengkap dan troubleshooting!
+
+═══════════════════════════════════════════════════════
